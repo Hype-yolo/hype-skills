@@ -37,7 +37,3 @@ npx skills add Hype-yolo/hype-skills
 ### 使用
 
 输入 `/benchmark`，或直接说「对标诊断」「对标产出」。它会先问你用哪个模式。
-
-### 致谢
-
-对标方法论框架受 dontbesilent（东哥）启发；口播铁律部分来自我自己的创作实践。
